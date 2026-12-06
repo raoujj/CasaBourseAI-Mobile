@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : CasaBourse AI
+ Fichier : popup_instrument_menu.xml
+ Description : Menu contextuel PopupMenu pour les actions sur un instrument financier
+ Responsable(s) :
+ - Nom Prénom
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_view_details"
+        android:title="Voir les détails" />
+
+    <item
+        android:id="@+id/action_toggle_favorite"
+        android:title="Ajouter / Retirer des favoris" />
+
+</menu>

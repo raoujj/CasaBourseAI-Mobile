@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CasaBourse AI</string>
+    <string name="app_tagline">Bourse de Casablanca &amp; Intelligence Artificielle</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_markets">Marchés</string>
+    <string name="nav_news">Actualités</string>
+    <string name="nav_favorites">Favoris</string>
+    <string name="nav_trading">Trading</string>
+    <string name="nav_more">Plus</string>
+
+    <!-- Market Screen -->
+    <string name="search_hint">Rechercher une action, symbole...</string>
+    <string name="filter_all">Tous</string>
+    <string name="filter_gainers">Hausse</string>
+    <string name="filter_losers">Baisse</string>
+    <string name="masi_index">Indice MASI</string>
+    <string name="msi20_index">Indice MSI20</string>
+    <string name="mock_data_notice">Données de démonstration fictives (Bourse de Casablanca)</string>
+
+    <!-- Stock Details -->
+    <string name="stock_details">Détails de l\'action</string>
+    <string name="predictions_ai">Prédictions IA</string>
+    <string name="stat_open">Ouverture</string>
+    <string name="stat_high">Plus haut</string>
+    <string name="stat_low">Plus bas</string>
+    <string name="stat_volume">Volume</string>
+    <string name="stat_market_cap">Capitalisation</string>
+    <string name="btn_ai_analysis">Analyser avec l\'IA</string>
+    <string name="btn_buy_sell">Trader cet instrument</string>
+
+    <!-- Predictions -->
+    <string name="ai_predictions_title">Prévisions IA CasaBourse</string>
+    <string name="ai_signal_title">Signal algorithmique</string>
+    <string name="target_price">Objectif de cours (30j)</string>
+    <string name="confidence_score">Indice de confiance IA</string>
+    <string name="signal_buy">ACHAT FORT</string>
+    <string name="signal_hold">CONSERVATION</string>
+    <string name="signal_sell">VENTE</string>
+    <string name="rationale_title">Analyse du modèle de Deep Learning</string>
+    <string name="disclaimer_notice">Attention : Les prévisions sont générées par un modèle prédictif expérimental à des fins éducatives universitaires uniquement.</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Mes Valeurs Favorites</string>
+    <string name="favorites_empty">Aucun instrument favori enregistre pour le moment.</string>
+    <string name="favorites_empty_sub">Appuyez sur l\'etoile à coté d\'une action pour la suivre rapidement.</string>
+
+    <!-- News -->
+    <string name="news_title">Actualités Financières</string>
+    <string name="news_subtitle">Actualites et analyses du marché marocain</string>
+
+    <!-- Trading / Portfolio -->
+    <string name="trading_title">Portefeuille Simulé</string>
+    <string name="portfolio_total_val">Valeur Totale du Portefeuille</string>
+    <string name="cash_available">Liquidités disponibles</string>
+    <string name="invested_val">Investi</string>
+    <string name="daily_pnl">Gain / Perte du jour</string>
+    <string name="my_positions">Mes Positions Active</string>
+
+    <!-- More / Settings -->
+    <string name="settings_title">Plus &amp; Paramètres</string>
+    <string name="sys_architecture">Architecture Système</string>
+    <string name="sys_arch_desc">Systeme tri-module : Mobile (Java/XML) + Backend (C# .NET) + ML Engine (Python)</string>
+    <string name="version_info">Version App : 1.0.0 (Build 1 - Java Native)</string>
+    <string name="univ_project">Projet Universitaire - Bourse de Casablanca AI</string>
+    <string name="about_dev">Développé en Java Android Native (MVVM + Repository)</string>
+
+    <!-- States -->
+    <string name="loading_data">Chargement des données du marché...</string>
+    <string name="error_loading">Erreur lors de la récupération des données.</string>
+    <string name="btn_retry">Réessayer</string>
+    <string name="empty_search">Aucun instrument ne correspond à votre recherche.</string>
+</resources>

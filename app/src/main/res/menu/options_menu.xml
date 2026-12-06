@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : CasaBourse AI
+ Fichier : options_menu.xml
+ Description : Menu d'options principal de la Toolbar (Actualiser et À propos)
+ Responsable(s) :
+ - Nom Prénom
+-->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_refresh"
+        android:icon="@drawable/ic_refresh"
+        android:title="Actualiser les données"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_about"
+        android:title="À propos de CasaBourse AI"
+        app:showAsAction="never" />
+
+</menu>
