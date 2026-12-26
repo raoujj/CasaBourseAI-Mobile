@@ -1,7 +1,7 @@
 /*
  * Projet : CasaBourse AI
  * Fichier : MarketsFragment.java
- * Description : Fragment de consultation de la liste des marchés avec recherche, filtres et PopupMenu (F1)
+ * Description : Fragment de consultation de la liste des marchés avec recherche, filtres et accès à la Heatmap (F1)
  * Responsable(s) :
  * - Nom Prénom
  */
@@ -49,6 +49,7 @@ public class MarketsFragment extends Fragment implements InstrumentAdapter.OnIns
     private LinearLayout layoutError;
     private TextView tvErrorMessage;
     private MaterialButton btnRetry;
+    private MaterialButton btnOpenHeatmap;
     private EditText etSearch;
 
     private TextView chipAll;
@@ -97,6 +98,7 @@ public class MarketsFragment extends Fragment implements InstrumentAdapter.OnIns
         layoutError = view.findViewById(R.id.layout_error);
         tvErrorMessage = view.findViewById(R.id.tv_error_message);
         btnRetry = view.findViewById(R.id.btn_retry);
+        btnOpenHeatmap = view.findViewById(R.id.btn_open_heatmap);
         etSearch = view.findViewById(R.id.et_search);
 
         chipAll = view.findViewById(R.id.chip_filter_all);
@@ -114,6 +116,13 @@ public class MarketsFragment extends Fragment implements InstrumentAdapter.OnIns
         swipeRefresh.setOnRefreshListener(() -> viewModel.loadInstruments());
 
         btnRetry.setOnClickListener(v -> viewModel.loadInstruments());
+
+        if (btnOpenHeatmap != null) {
+            btnOpenHeatmap.setOnClickListener(v -> {
+                Intent intent = new Intent(requireContext(), HeatmapActivity.class);
+                startActivity(intent);
+            });
+        }
 
         etSearch.addTextChangedListener(new TextWatcher() {
             @Override

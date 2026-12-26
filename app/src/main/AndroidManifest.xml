@@ -2,7 +2,7 @@
 <!--
  Projet : CasaBourse AI
  Fichier : AndroidManifest.xml
- Description : Configuration du manifeste Android avec autorisations réseau et déclaration des 7 activités du TP1
+ Description : Configuration du manifeste Android avec autorisations réseau et déclaration des 7 activités du TP1 + HeatmapActivity
  Responsable(s) :
  - Nom Prénom
 -->
@@ -22,6 +22,7 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:usesCleartextTraffic="true"
+        android:networkSecurityConfig="@xml/network_security_config"
         android:theme="@style/Theme.CasaBourseAI">
 
         <!-- 1. Activité Principale (Bottom Navigation & 5 Fragments) -->
@@ -76,6 +77,13 @@
             android:name=".ui.settings.DividendsActivity"
             android:exported="false"
             android:label="Historique des Dividendes"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- 8. Carte de Chaleur du Marché (Heatmap & Largeur du Marché - Phase 2) -->
+        <activity
+            android:name=".ui.markets.HeatmapActivity"
+            android:exported="false"
+            android:label="Carte de Chaleur du Marché"
             android:parentActivityName=".MainActivity" />
 
     </application>

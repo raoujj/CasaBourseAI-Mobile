@@ -2,7 +2,7 @@
 <!--
  Projet : CasaBourse AI
  Fichier : fragment_trading.xml
- Description : Interface graphique du portefeuille de trading simulé avec boutons d'action (F5)
+ Description : Interface graphique du portefeuille de trading simulé avec fallback visuel complet (F5)
  Responsable(s) :
  - Nom Prénom
 -->
@@ -64,10 +64,11 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
+                    android:text="142 000,00 MAD"
                     android:textColor="@color/text_primary"
                     android:textSize="30sp"
                     android:textStyle="bold"
-                    tools:text="145 800,00 MAD" />
+                    tools:text="142 000,00 MAD" />
 
                 <LinearLayout
                     android:id="@+id/pill_portfolio_pnl"
@@ -90,10 +91,11 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="4dp"
+                        android:text="+5 000,00 MAD (+3.64%) aujourd'hui"
                         android:textColor="@color/green_up"
                         android:textSize="13sp"
                         android:textStyle="bold"
-                        tools:text="+2 450,00 MAD (+1.71%) aujourd'hui" />
+                        tools:text="+5 000,00 MAD (+3.64%) aujourd'hui" />
                 </LinearLayout>
 
                 <View
@@ -125,10 +127,11 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="2dp"
+                            android:text="108 200,00 MAD"
                             android:textColor="@color/text_primary"
                             android:textSize="15sp"
                             android:textStyle="bold"
-                            tools:text="112 000,00 MAD" />
+                            tools:text="108 200,00 MAD" />
                     </LinearLayout>
 
                     <LinearLayout
@@ -149,6 +152,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="2dp"
+                            android:text="33 800,00 MAD"
                             android:textColor="@color/text_primary"
                             android:textSize="15sp"
                             android:textStyle="bold"

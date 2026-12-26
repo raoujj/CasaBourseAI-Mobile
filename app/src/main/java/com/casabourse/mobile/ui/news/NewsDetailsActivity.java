@@ -1,7 +1,7 @@
 /*
  * Projet : CasaBourse AI
  * Fichier : NewsDetailsActivity.java
- * Description : Écran d'affichage détaillé d'un article d'actualité financière connecté à l'API C# ASP.NET Core (F8)
+ * Description : Écran de lecture détaillée d'un article financier géré via NewsDetailsViewModel (F8, MVVM)
  * Responsable(s) :
  * - Nom Prénom
  */
@@ -12,21 +12,21 @@ import android.widget.TextView;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
+import androidx.lifecycle.ViewModelProvider;
 
 import com.casabourse.mobile.R;
 import com.casabourse.mobile.common.Resource;
-import com.casabourse.mobile.data.remote.dto.NewsDto;
-import com.casabourse.mobile.data.repository.NewsRepository;
 
 public class NewsDetailsActivity extends AppCompatActivity {
 
     public static final String EXTRA_ARTICLE_ID = "articleId";
 
-    private NewsRepository repository;
+    private NewsDetailsViewModel viewModel;
+
     private Toolbar toolbar;
     private TextView tvCategory;
-    private TextView tvSourceTime;
     private TextView tvTitle;
+    private TextView tvSourceTime;
     private TextView tvContent;
 
     private String articleId;
@@ -43,22 +43,23 @@ public class NewsDetailsActivity extends AppCompatActivity {
             return insets;
         });
 
-        repository = new NewsRepository();
+        viewModel = new ViewModelProvider(this).get(NewsDetailsViewModel.class);
 
         if (getIntent() != null) {
             articleId = getIntent().getStringExtra(EXTRA_ARTICLE_ID);
         }
+        if (articleId == null) articleId = "n1";
 
         initViews();
         setupToolbar();
-        loadNewsArticle();
+        loadArticle();
     }
 
     private void initViews() {
         toolbar = findViewById(R.id.toolbar);
         tvCategory = findViewById(R.id.tv_news_detail_category);
-        tvSourceTime = findViewById(R.id.tv_news_detail_source_time);
         tvTitle = findViewById(R.id.tv_news_detail_title);
+        tvSourceTime = findViewById(R.id.tv_news_detail_source_time);
         tvContent = findViewById(R.id.tv_news_detail_content);
     }
 
@@ -71,32 +72,19 @@ public class NewsDetailsActivity extends AppCompatActivity {
         toolbar.setNavigationOnClickListener(v -> finish());
     }
 
-    private void loadNewsArticle() {
-        if (articleId == null) {
-            tvTitle.setText("Identifiant d'article manquant");
-            tvContent.setText("Aucune information d'actualité disponible.");
-            return;
-        }
+    private void loadArticle() {
+        viewModel.getNewsById(articleId).observe(this, resource -> {
+            if (resource != null && resource.status == Resource.Status.SUCCESS && resource.data != null) {
+                var dto = resource.data;
+                tvCategory.setText(dto.getCategory() != null ? dto.getCategory() : "Bourse");
+                tvTitle.setText(dto.getTitle() != null ? dto.getTitle() : "Article financier");
 
-        repository.getNewsById(articleId).observe(this, resource -> {
-            if (resource == null) return;
+                String source = dto.getSource() != null ? dto.getSource() : "CasaFinance";
+                String time = dto.getTimestamp() != null ? dto.getTimestamp() : "Aujourd'hui";
+                tvSourceTime.setText(source + " • " + time);
 
-            if (resource.status == Resource.Status.SUCCESS && resource.data != null) {
-                bindArticle(resource.data);
-            } else if (resource.status == Resource.Status.ERROR) {
-                tvTitle.setText("Actualité indisponible");
-                tvContent.setText(resource.message != null ? resource.message : "Impossible de contacter le serveur d'actualités.");
+                tvContent.setText(dto.getContent() != null ? dto.getContent() : (dto.getSnippet() != null ? dto.getSnippet() : ""));
             }
         });
-    }
-
-    private void bindArticle(NewsDto article) {
-        tvCategory.setText(article.getCategory() != null ? article.getCategory() : "Bourse");
-        String srcTime = (article.getSource() != null ? article.getSource() : "Source Bourse") +
-                " • " + (article.getTimestamp() != null ? article.getTimestamp() : "");
-        tvSourceTime.setText(srcTime);
-        tvTitle.setText(article.getTitle() != null ? article.getTitle() : "Sans titre");
-        String text = article.getContent() != null ? article.getContent() : article.getSnippet();
-        tvContent.setText(text != null ? text : "Contenu indisponible.");
     }
 }

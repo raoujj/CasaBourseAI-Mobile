@@ -2,7 +2,7 @@
 <!--
  Projet : CasaBourse AI
  Fichier : fragment_markets.xml
- Description : Interface graphique de la liste des marchés avec recherche et filtres (F1)
+ Description : Interface graphique de la liste des marchés avec recherche, filtres et accès à la Heatmap (F1 & Phase 2)
  Responsable(s) :
  - Nom Prénom
 -->
@@ -13,7 +13,7 @@
     android:layout_height="match_parent"
     android:background="@color/bg_main">
 
-    <!-- Top Bar Title -->
+    <!-- Top Bar Title & Heatmap Button -->
     <TextView
         android:id="@+id/tv_header_title"
         android:layout_width="wrap_content"
@@ -33,11 +33,25 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="16dp"
         android:layout_marginTop="2dp"
-        android:text="Cotations &amp; Variations en temps réel"
+        android:text="Cotations &amp; Variations hebdomadaires"
         android:textColor="@color/text_secondary"
         android:textSize="13sp"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tv_header_title" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_open_heatmap"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:layout_marginEnd="16dp"
+        android:text="🔥 Carte de Chaleur"
+        android:textColor="@color/primary_blue"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/tv_header_subtitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/tv_header_title" />
 
     <!-- Search Box -->
     <LinearLayout

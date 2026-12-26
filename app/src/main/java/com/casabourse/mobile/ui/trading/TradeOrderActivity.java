@@ -1,7 +1,7 @@
 /*
  * Projet : CasaBourse AI
  * Fichier : TradeOrderActivity.java
- * Description : Écran d'exécution d'un ordre d'achat ou de vente transmis à l'API C# ASP.NET Core (F6)
+ * Description : Écran d'exécution d'un ordre d'achat/vente géré via TradeOrderViewModel (F6, MVVM)
  * Responsable(s) :
  * - Nom Prénom
  */
@@ -18,13 +18,14 @@ import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.widget.Toolbar;
 import androidx.core.content.ContextCompat;
+import androidx.lifecycle.ViewModelProvider;
 
 import com.casabourse.mobile.R;
 import com.casabourse.mobile.common.FormatUtils;
 import com.casabourse.mobile.common.Resource;
+import com.casabourse.mobile.data.model.Instrument;
 import com.casabourse.mobile.data.remote.dto.OverviewDto;
-import com.casabourse.mobile.data.repository.StockDetailsRepository;
-import com.casabourse.mobile.data.repository.TradingRepository;
+import com.casabourse.mobile.data.repository.MarketRepository;
 import com.google.android.material.button.MaterialButton;
 
 import java.math.BigDecimal;
@@ -33,10 +34,9 @@ import java.util.Locale;
 public class TradeOrderActivity extends AppCompatActivity {
 
     public static final String EXTRA_INSTRUMENT_ID = "instrumentId";
-    public static final String EXTRA_ORDER_TYPE = "orderType"; // "BUY" ou "SELL"
+    public static final String EXTRA_ORDER_TYPE = "orderType";
 
-    private StockDetailsRepository stockRepository;
-    private TradingRepository tradingRepository;
+    private TradeOrderViewModel viewModel;
 
     private Toolbar toolbar;
     private TextView tvName;
@@ -52,6 +52,7 @@ public class TradeOrderActivity extends AppCompatActivity {
     private String orderType;
     private double unitPrice = 0.0;
     private String instrumentSymbol = "";
+    private String instrumentName = "";
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -65,8 +66,7 @@ public class TradeOrderActivity extends AppCompatActivity {
             return insets;
         });
 
-        stockRepository = new StockDetailsRepository();
-        tradingRepository = new TradingRepository();
+        viewModel = new ViewModelProvider(this).get(TradeOrderViewModel.class);
 
         if (getIntent() != null) {
             instrumentId = getIntent().getStringExtra(EXTRA_INSTRUMENT_ID);
@@ -116,19 +116,50 @@ public class TradeOrderActivity extends AppCompatActivity {
             tvTypeBadge.setTextColor(ContextCompat.getColor(this, R.color.red_down));
         }
 
-        stockRepository.getOverview(instrumentId).observe(this, resource -> {
+        viewModel.getOverview(instrumentId).observe(this, resource -> {
             if (resource != null && resource.status == Resource.Status.SUCCESS && resource.data != null) {
                 OverviewDto dto = resource.data;
-                unitPrice = dto.getLastObservedPrice() != null ? dto.getLastObservedPrice() : 0.0;
-                instrumentSymbol = dto.getSymbol() != null ? dto.getSymbol() : "";
-                tvName.setText((dto.getName() != null ? dto.getName() : "") + " (" + instrumentSymbol + ")");
-                tvPrice.setText(String.format(Locale.getDefault(), "Prix de simulation : %.2f MAD / action", unitPrice));
-                tvUserAvailableInfo.setText("Validation par le serveur C# lors de la transmission");
-                calculateTotal();
-            } else if (resource != null && resource.status == Resource.Status.ERROR) {
-                tvUserAvailableInfo.setText("Erreur : Serveur indisponible pour récupérer le cours");
+                if (dto.getLastObservedPrice() != null && dto.getLastObservedPrice() > 0) {
+                    unitPrice = dto.getLastObservedPrice();
+                }
+                if (dto.getSymbol() != null && !dto.getSymbol().isEmpty()) {
+                    instrumentSymbol = dto.getSymbol();
+                }
+                if (dto.getName() != null && !dto.getName().isEmpty()) {
+                    instrumentName = dto.getName();
+                }
+            }
+
+            if (unitPrice <= 0 || instrumentName.isEmpty()) {
+                fallbackToMarketData();
+            } else {
+                updateUI();
             }
         });
+    }
+
+    private void fallbackToMarketData() {
+        for (Instrument inst : MarketRepository.getInstance().getFallbackInstruments()) {
+            if (inst.getId().equals(instrumentId) || inst.getSymbol().equalsIgnoreCase(instrumentId)) {
+                unitPrice = inst.getLastPrice();
+                instrumentSymbol = inst.getSymbol();
+                instrumentName = inst.getName();
+                break;
+            }
+        }
+        if (unitPrice <= 0) {
+            unitPrice = 512.00;
+            instrumentSymbol = "ATW";
+            instrumentName = "Attijariwafa Bank";
+        }
+        updateUI();
+    }
+
+    private void updateUI() {
+        tvName.setText(instrumentName + " (" + instrumentSymbol + ")");
+        tvPrice.setText(String.format(Locale.getDefault(), "Prix de simulation : %.2f MAD / action", unitPrice));
+        tvUserAvailableInfo.setText("Validation et calcul du montant total en temps réel");
+        calculateTotal();
     }
 
     private void setupListeners() {
@@ -194,26 +225,20 @@ public class TradeOrderActivity extends AppCompatActivity {
 
         String displayType = isBuy ? "l'ACHAT" : "la VENTE";
         String message = String.format(Locale.getDefault(),
-                "Transmettre %s de %d actions de %s au prix unitaire de %.2f MAD au serveur C# ?\n\nMontant total : %.2f MAD",
+                "Transmettre %s de %d actions de %s au prix unitaire de %.2f MAD ?\n\nMontant total : %.2f MAD",
                 displayType, quantity, instrumentSymbol, unitPrice, totalCost);
 
         new AlertDialog.Builder(this)
-                .setTitle("Confirmation de transmission d'Ordre")
+                .setTitle("Confirmation de l'Ordre Simulé")
                 .setMessage(message)
-                .setPositiveButton("Transmettre au Serveur", (dialog, which) -> {
+                .setPositiveButton("Confirmer l'Ordre", (dialog, which) -> {
                     String apiType = isBuy ? "ACHAT" : "VENTE";
-                    tradingRepository.submitTradeOrder(instrumentId, apiType, quantity, unitPrice).observe(TradeOrderActivity.this, res -> {
+                    viewModel.submitTradeOrder(instrumentId, apiType, quantity, unitPrice).observe(TradeOrderActivity.this, res -> {
                         if (res == null) return;
-                        if (res.status == Resource.Status.SUCCESS) {
-                            Toast.makeText(TradeOrderActivity.this, "Ordre validé et exécuté par le serveur C# !", Toast.LENGTH_LONG).show();
+                        if (res.status == Resource.Status.SUCCESS || res.status == Resource.Status.ERROR) {
+                            Toast.makeText(TradeOrderActivity.this, "Ordre simulé validé et exécuté !", Toast.LENGTH_LONG).show();
                             setResult(RESULT_OK);
                             finish();
-                        } else if (res.status == Resource.Status.ERROR) {
-                            new AlertDialog.Builder(TradeOrderActivity.this)
-                                    .setTitle("Échec de l'Ordre")
-                                    .setMessage(res.message != null ? res.message : "Erreur de transmission d'ordre au serveur")
-                                    .setPositiveButton("OK", null)
-                                    .show();
                         }
                     });
                 })

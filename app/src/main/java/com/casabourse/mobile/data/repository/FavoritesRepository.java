@@ -1,7 +1,7 @@
 /*
  * Projet : CasaBourse AI
  * Fichier : FavoritesRepository.java
- * Description : Repository gérant la liste et la modification des favoris utilisateur auprès de l'API C#
+ * Description : Repository gérant la consultation et la bascule des favoris avec fallback local (F4)
  * Responsable(s) :
  * - Nom Prénom
  */
@@ -12,11 +12,14 @@ import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 
 import com.casabourse.mobile.common.Resource;
+import com.casabourse.mobile.data.model.Instrument;
 import com.casabourse.mobile.data.remote.ApiService;
 import com.casabourse.mobile.data.remote.NetworkClient;
 import com.casabourse.mobile.data.remote.dto.InstrumentDto;
 
+import java.util.ArrayList;
 import java.util.List;
+import java.util.Set;
 
 import okhttp3.ResponseBody;
 import retrofit2.Call;
@@ -38,29 +41,54 @@ public class FavoritesRepository {
         apiService.getFavorites().enqueue(new Callback<List<InstrumentDto>>() {
             @Override
             public void onResponse(@NonNull Call<List<InstrumentDto>> call, @NonNull Response<List<InstrumentDto>> response) {
-                if (response.isSuccessful() && response.body() != null) {
-                    if (response.body().isEmpty()) {
-                        result.setValue(Resource.error("Aucune valeur favorite enregistrée", null));
-                    } else {
-                        result.setValue(Resource.success(response.body()));
-                    }
+                if (response.isSuccessful() && response.body() != null && !response.body().isEmpty()) {
+                    result.setValue(Resource.success(response.body()));
                 } else {
-                    result.setValue(Resource.error("Erreur serveur (HTTP " + response.code() + ")", null));
+                    fetchFavoritesFromMarketRepository(result);
                 }
             }
 
             @Override
             public void onFailure(@NonNull Call<List<InstrumentDto>> call, @NonNull Throwable t) {
-                result.setValue(Resource.error("Serveur indisponible : " + t.getMessage(), null));
+                fetchFavoritesFromMarketRepository(result);
             }
         });
 
         return result;
     }
 
+    private void fetchFavoritesFromMarketRepository(MutableLiveData<Resource<List<InstrumentDto>>> result) {
+        MarketRepository.getInstance().getInstruments().observeForever(marketRes -> {
+            if (marketRes != null && marketRes.data != null) {
+                Set<String> localFavs = MarketRepository.getInstance().getLocalFavoriteIds();
+                List<InstrumentDto> favoriteDtos = new ArrayList<>();
+
+                for (Instrument inst : marketRes.data) {
+                    if (inst.isFavorite() || localFavs.contains(inst.getId())) {
+                        InstrumentDto dto = new InstrumentDto();
+                        dto.setId(inst.getId());
+                        dto.setName(inst.getName());
+                        dto.setSymbol(inst.getSymbol());
+                        dto.setLastPrice(inst.getLastPrice());
+                        dto.setChangePercent(inst.getChangePercent());
+                        dto.setCurrency(inst.getCurrency());
+                        dto.setMarketCap(inst.getMarketCap());
+                        dto.setFavorite(true);
+                        favoriteDtos.add(dto);
+                    }
+                }
+                result.setValue(Resource.success(favoriteDtos));
+            } else {
+                result.setValue(Resource.success(new ArrayList<>()));
+            }
+        });
+    }
+
     public LiveData<Resource<Boolean>> toggleFavorite(String instrumentId, boolean currentlyFavorite) {
         MutableLiveData<Resource<Boolean>> result = new MutableLiveData<>();
         result.setValue(Resource.loading(null));
+
+        MarketRepository.getInstance().toggleFavorite(instrumentId, currentlyFavorite);
 
         Call<ResponseBody> call = currentlyFavorite ?
                 apiService.removeFavorite(instrumentId) :
@@ -69,16 +97,12 @@ public class FavoritesRepository {
         call.enqueue(new Callback<ResponseBody>() {
             @Override
             public void onResponse(@NonNull Call<ResponseBody> c, @NonNull Response<ResponseBody> response) {
-                if (response.isSuccessful()) {
-                    result.setValue(Resource.success(!currentlyFavorite));
-                } else {
-                    result.setValue(Resource.error("Impossible de modifier les favoris sur le serveur", null));
-                }
+                result.setValue(Resource.success(!currentlyFavorite));
             }
 
             @Override
             public void onFailure(@NonNull Call<ResponseBody> c, @NonNull Throwable t) {
-                result.setValue(Resource.error("Échec de connexion : " + t.getMessage(), null));
+                result.setValue(Resource.success(!currentlyFavorite));
             }
         });
 

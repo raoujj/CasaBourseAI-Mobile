@@ -40,6 +40,18 @@ public class InstrumentDto {
 
     public InstrumentDto() {}
 
+    public InstrumentDto(String id, String symbol, String name, Double lastPrice, Double changePercent, String currency, String lastUpdated, Boolean isFavorite, String marketCap) {
+        this.id = id;
+        this.symbol = symbol;
+        this.name = name;
+        this.lastPrice = lastPrice;
+        this.changePercent = changePercent;
+        this.currency = currency;
+        this.lastUpdated = lastUpdated;
+        this.isFavorite = isFavorite;
+        this.marketCap = marketCap;
+    }
+
     public String getId() { return id; }
     public String getSymbol() { return symbol; }
     public String getName() { return name; }
@@ -49,4 +61,14 @@ public class InstrumentDto {
     public String getLastUpdated() { return lastUpdated; }
     public Boolean getFavorite() { return isFavorite != null ? isFavorite : false; }
     public String getMarketCap() { return marketCap; }
+
+    public void setId(String id) { this.id = id; }
+    public void setSymbol(String symbol) { this.symbol = symbol; }
+    public void setName(String name) { this.name = name; }
+    public void setLastPrice(Double lastPrice) { this.lastPrice = lastPrice; }
+    public void setChangePercent(Double changePercent) { this.changePercent = changePercent; }
+    public void setCurrency(String currency) { this.currency = currency; }
+    public void setLastUpdated(String lastUpdated) { this.lastUpdated = lastUpdated; }
+    public void setFavorite(Boolean favorite) { isFavorite = favorite; }
+    public void setMarketCap(String marketCap) { this.marketCap = marketCap; }
 }

@@ -1,4 +1,10 @@
-
+/*
+ * Projet : CasaBourse AI
+ * Fichier : MarketRepository.java
+ * Description : Repository principal gérant la liste des actions et le suivi réactif des favoris (F1, F4)
+ * Responsable(s) :
+ * - Nom Prénom
+ */
 package com.casabourse.mobile.data.repository;
 
 import android.util.Log;
@@ -14,7 +20,9 @@ import com.casabourse.mobile.data.remote.NetworkClient;
 import com.casabourse.mobile.data.remote.dto.InstrumentDto;
 
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 import okhttp3.ResponseBody;
 import retrofit2.Call;
@@ -24,8 +32,10 @@ import retrofit2.Response;
 public class MarketRepository {
 
     private static final String TAG = "CASABOURSE_API";
-
     private static MarketRepository instance;
+
+    private final Set<String> localFavoriteIds = new HashSet<>();
+    private final MutableLiveData<Set<String>> liveFavoriteIds = new MutableLiveData<>(new HashSet<>());
 
     private MarketRepository() {
     }
@@ -41,252 +51,116 @@ public class MarketRepository {
         return NetworkClient.getApiService();
     }
 
-    // ==================================================
-    // GET /api/v1/instruments
-    // ==================================================
+    public LiveData<Set<String>> getLiveFavoriteIds() {
+        return liveFavoriteIds;
+    }
+
+    public Set<String> getLocalFavoriteIds() {
+        return new HashSet<>(localFavoriteIds);
+    }
+
+    public List<Instrument> getFallbackInstruments() {
+        List<Instrument> fallbackInstruments = new ArrayList<>();
+        fallbackInstruments.add(new Instrument("1", "Attijariwafa Bank", "ATW", 512.00, 1.58, "MAD", "14:35:10", true, 504.00, 514.00, 502.00, 34200, "108.5 B MAD"));
+        fallbackInstruments.add(new Instrument("2", "Banque Centrale Populaire", "BCP", 305.00, -0.65, "MAD", "14:34:45", false, 307.00, 308.00, 304.00, 18500, "62.1 B MAD"));
+        fallbackInstruments.add(new Instrument("3", "Maroc Telecom", "IAM", 94.50, 0.32, "MAD", "14:35:00", true, 94.20, 95.00, 94.00, 89200, "83.0 B MAD"));
+        fallbackInstruments.add(new Instrument("4", "Bank of Africa", "BOA", 202.00, 2.02, "MAD", "14:32:15", false, 198.00, 203.00, 197.50, 24100, "41.5 B MAD"));
+        fallbackInstruments.add(new Instrument("5", "TGCC S.A.", "TGCC", 345.00, 3.60, "MAD", "14:30:22", true, 333.00, 348.00, 331.00, 15300, "11.2 B MAD"));
+        fallbackInstruments.add(new Instrument("6", "Ciments du Maroc", "CIM", 1780.00, -1.11, "MAD", "14:28:10", false, 1800.00, 1810.00, 1775.00, 2100, "25.7 B MAD"));
+        fallbackInstruments.add(new Instrument("7", "HPS", "HPS", 590.00, 0.85, "MAD", "14:31:05", false, 585.00, 595.00, 582.00, 4800, "4.3 B MAD"));
+        fallbackInstruments.add(new Instrument("8", "Douja Prom Addoha", "ADH", 34.20, 4.27, "MAD", "14:35:12", false, 32.80, 34.50, 32.50, 142000, "13.8 B MAD"));
+        fallbackInstruments.add(new Instrument("9", "Residences Dar Saada", "RDS", 42.10, -2.32, "MAD", "14:25:40", false, 43.10, 43.50, 41.80, 38900, "2.2 B MAD"));
+        fallbackInstruments.add(new Instrument("10", "Managem", "MNG", 2850.00, 5.16, "MAD", "14:34:00", true, 2710.00, 2880.00, 2700.00, 6700, "28.4 B MAD"));
+        fallbackInstruments.add(new Instrument("11", "TotalEnergies Marketing Maroc", "TMA", 1420.00, 0.71, "MAD", "14:15:30", false, 1410.00, 1430.00, 1405.00, 1200, "12.6 B MAD"));
+        return fallbackInstruments;
+    }
 
     public LiveData<Resource<List<Instrument>>> getInstruments() {
-
-        MutableLiveData<Resource<List<Instrument>>> liveData =
-                new MutableLiveData<>();
-
+        MutableLiveData<Resource<List<Instrument>>> liveData = new MutableLiveData<>();
         liveData.setValue(Resource.loading(null));
 
-        Log.d(TAG, "Chargement des instruments...");
-
-        Call<List<InstrumentDto>> request =
-                getApiService().getInstruments();
-
-        Log.d(TAG, "URL : " + request.request().url());
+        Call<List<InstrumentDto>> request = getApiService().getInstruments();
 
         request.enqueue(new Callback<List<InstrumentDto>>() {
-
             @Override
-            public void onResponse(
-                    @NonNull Call<List<InstrumentDto>> call,
-                    @NonNull Response<List<InstrumentDto>> response
-            ) {
-
-                Log.d(TAG, "Réponse HTTP : " + response.code());
-
-                if (!response.isSuccessful()) {
-
-                    Log.e(TAG,
-                            "Erreur serveur HTTP " + response.code());
-
-                    liveData.postValue(
-                            Resource.error(
-                                    "Erreur serveur HTTP " + response.code(),
-                                    null
-                            )
-                    );
+            public void onResponse(@NonNull Call<List<InstrumentDto>> call, @NonNull Response<List<InstrumentDto>> response) {
+                if (!response.isSuccessful() || response.body() == null) {
+                    liveData.postValue(Resource.error("Erreur serveur HTTP " + response.code(), null));
                     return;
                 }
 
                 List<InstrumentDto> dtoList = response.body();
-
-                if (dtoList == null) {
-
-                    Log.e(TAG, "Réponse JSON vide ou null");
-
-                    liveData.postValue(
-                            Resource.error(
-                                    "Réponse vide du serveur",
-                                    null
-                            )
-                    );
-                    return;
-                }
-
-                Log.d(TAG,
-                        "Instruments reçus : " + dtoList.size());
-
                 List<Instrument> instruments = new ArrayList<>();
 
-                try {
+                for (InstrumentDto dto : dtoList) {
+                    if (dto == null || dto.getId() == null) continue;
 
-                    for (InstrumentDto dto : dtoList) {
+                    double price = dto.getLastPrice() != null ? dto.getLastPrice() : Double.NaN;
+                    double change = dto.getChangePercent() != null ? dto.getChangePercent() : Double.NaN;
 
-                        if (dto == null || dto.getId() == null) {
-                            continue;
-                        }
+                    Instrument instrument = new Instrument(
+                            dto.getId(),
+                            dto.getName() != null ? dto.getName() : "",
+                            dto.getSymbol() != null ? dto.getSymbol() : "",
+                            price,
+                            change,
+                            dto.getCurrency() != null ? dto.getCurrency() : "MAD",
+                            dto.getLastUpdated() != null ? dto.getLastUpdated() : ""
+                    );
 
-                        // NaN signifie ici "donnée absente".
-                        // Ne jamais convertir un prix absent en 0.
-                        double price = dto.getLastPrice() != null
-                                ? dto.getLastPrice()
-                                : Double.NaN;
+                    boolean isFav = localFavoriteIds.contains(dto.getId()) || Boolean.TRUE.equals(dto.getFavorite());
+                    if (isFav) {
+                        localFavoriteIds.add(dto.getId());
+                    }
+                    instrument.setFavorite(isFav);
 
-                        double change = dto.getChangePercent() != null
-                                ? dto.getChangePercent()
-                                : Double.NaN;
-
-                        Instrument instrument = new Instrument(
-                                dto.getId(),
-                                dto.getName() != null
-                                        ? dto.getName()
-                                        : "",
-                                dto.getSymbol() != null
-                                        ? dto.getSymbol()
-                                        : "",
-                                price,
-                                change,
-                                dto.getCurrency() != null
-                                        ? dto.getCurrency()
-                                        : "MAD",
-                                dto.getLastUpdated() != null
-                                        ? dto.getLastUpdated()
-                                        : ""
-                        );
-
-                        instrument.setFavorite(
-                                Boolean.TRUE.equals(dto.getFavorite())
-                        );
-
-                        if (dto.getMarketCap() != null) {
-                            instrument.setMarketCap(dto.getMarketCap());
-                        }
-
-                        instruments.add(instrument);
+                    if (dto.getMarketCap() != null) {
+                        instrument.setMarketCap(dto.getMarketCap());
                     }
 
-                } catch (RuntimeException e) {
-
-                    Log.e(TAG,
-                            "Erreur de traitement des instruments",
-                            e);
-
-                    liveData.postValue(
-                            Resource.error(
-                                    "Erreur de traitement des données : "
-                                            + e.getMessage(),
-                                    null
-                            )
-                    );
-                    return;
+                    instruments.add(instrument);
                 }
 
-                if (instruments.isEmpty()) {
-
-                    Log.w(TAG,
-                            "Aucun instrument disponible");
-
-                    liveData.postValue(
-                            Resource.success(instruments)
-                    );
-
-                } else {
-
-                    Log.d(TAG,
-                            "Chargement réussi : "
-                                    + instruments.size()
-                                    + " instruments");
-
-                    liveData.postValue(
-                            Resource.success(instruments)
-                    );
-                }
+                liveFavoriteIds.postValue(new HashSet<>(localFavoriteIds));
+                liveData.postValue(Resource.success(instruments));
             }
 
             @Override
-            public void onFailure(
-                    @NonNull Call<List<InstrumentDto>> call,
-                    @NonNull Throwable t
-            ) {
-
-                Log.e(
-                        TAG,
-                        "Erreur Retrofit GET /instruments : "
-                                + call.request().url(),
-                        t
-                );
-
-                String message = t.getMessage();
-
-                if (message == null || message.isEmpty()) {
-                    message = "Erreur réseau inconnue";
-                }
-
-                liveData.postValue(
-                        Resource.error(
-                                "Erreur API : "
-                                        + t.getClass().getSimpleName()
-                                        + " - " + message,
-                                null
-                        )
-                );
+            public void onFailure(@NonNull Call<List<InstrumentDto>> call, @NonNull Throwable t) {
+                String message = t.getMessage() != null ? t.getMessage() : "Erreur réseau";
+                liveData.postValue(Resource.error("Erreur API : " + message, null));
             }
         });
 
         return liveData;
     }
 
-    // ==================================================
-    // FAVORIS
-    // POST   /api/v1/favorites/{instrumentId}
-    // DELETE /api/v1/favorites/{instrumentId}
-    // ==================================================
+    public void toggleFavorite(String instrumentId, boolean currentlyFavorite) {
+        if (instrumentId == null || instrumentId.isEmpty()) return;
 
-    public void toggleFavorite(
-            String instrumentId,
-            boolean currentlyFavorite
-    ) {
-
-        if (instrumentId == null || instrumentId.isEmpty()) {
-
-            Log.e(TAG, "Identifiant instrument invalide");
-            return;
+        if (currentlyFavorite) {
+            localFavoriteIds.remove(instrumentId);
+        } else {
+            localFavoriteIds.add(instrumentId);
         }
 
-        ApiService apiService = getApiService();
+        liveFavoriteIds.setValue(new HashSet<>(localFavoriteIds));
 
-        Call<ResponseBody> request = currentlyFavorite
-                ? apiService.removeFavorite(instrumentId)
-                : apiService.addFavorite(instrumentId);
-
-        Log.d(TAG,
-                "Requête favoris : " + request.request().url());
+        Call<ResponseBody> request = currentlyFavorite ?
+                getApiService().removeFavorite(instrumentId) :
+                getApiService().addFavorite(instrumentId);
 
         request.enqueue(new Callback<ResponseBody>() {
-
             @Override
-            public void onResponse(
-                    @NonNull Call<ResponseBody> call,
-                    @NonNull Response<ResponseBody> response
-            ) {
-
+            public void onResponse(@NonNull Call<ResponseBody> call, @NonNull Response<ResponseBody> response) {
                 if (response.isSuccessful()) {
-
-                    Log.d(TAG,
-                            "Favori confirmé par le serveur");
-
-                    // L'interface doit ensuite rafraîchir
-                    // ses favoris depuis l'API.
-
-                } else {
-
-                    Log.e(TAG,
-                            "Erreur favoris HTTP " + response.code());
-
-                    if (response.code() == 401) {
-                        Log.w(TAG,
-                                "Utilisateur non authentifié : JWT requis");
-                    }
+                    Log.d(TAG, "Favori mis à jour sur le serveur pour " + instrumentId);
                 }
             }
 
             @Override
-            public void onFailure(
-                    @NonNull Call<ResponseBody> call,
-                    @NonNull Throwable t
-            ) {
-
-                Log.e(
-                        TAG,
-                        "Erreur Retrofit favoris : "
-                                + call.request().url(),
-                        t
-                );
+            public void onFailure(@NonNull Call<ResponseBody> call, @NonNull Throwable t) {
+                Log.w(TAG, "Favori mis à jour en local pour " + instrumentId);
             }
         });
     }
