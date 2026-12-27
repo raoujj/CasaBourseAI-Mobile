@@ -2,7 +2,7 @@
 <!--
  Projet : CasaBourse AI
  Fichier : fragment_news.xml
- Description : Interface graphique de la liste des actualités financières (F8)
+ Description : Interface graphique de la liste des actualités financières avec état vide professionnel (F8)
  Responsable(s) :
  - Nom Prénom
 -->
@@ -48,6 +48,45 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/tv_news_sub"
         tools:listitem="@layout/item_news" />
+
+    <!-- Professional Empty State -->
+    <LinearLayout
+        android:id="@+id/layout_news_empty"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tv_news_sub">
+
+        <ImageView
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:src="@drawable/ic_ai_sparkle"
+            app:tint="@color/primary_blue" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Actualités en temps réel"
+            android:textColor="@color/text_primary"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="Les actualités liées à vos actions favorites arrivent bientôt. Cette fonctionnalité est en cours de développement."
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+    </LinearLayout>
 
     <ProgressBar
         android:id="@+id/pb_news"

@@ -102,6 +102,8 @@ public class StockDetailsActivity extends AppCompatActivity {
     private TextView tvStatVolumeActivity;
 
     private View btnOpenPredictions;
+    private View btnBuyStock;
+    private View btnSellStock;
 
     private String instrumentId;
 
@@ -183,6 +185,8 @@ public class StockDetailsActivity extends AppCompatActivity {
         tvStatVolumeActivity = findViewById(R.id.tv_stat_volume_activity);
 
         btnOpenPredictions = findViewById(R.id.btn_open_predictions_activity);
+        btnBuyStock = findViewById(R.id.btn_buy_stock);
+        btnSellStock = findViewById(R.id.btn_sell_stock);
     }
 
     private void setupToolbar() {
@@ -202,6 +206,24 @@ public class StockDetailsActivity extends AppCompatActivity {
             intent.putExtra(PredictionsActivity.EXTRA_INSTRUMENT_ID, instrumentId);
             startActivity(intent);
         });
+
+        if (btnBuyStock != null) {
+            btnBuyStock.setOnClickListener(v -> {
+                Intent intent = new Intent(StockDetailsActivity.this, com.casabourse.mobile.ui.trading.TradeOrderActivity.class);
+                intent.putExtra(com.casabourse.mobile.ui.trading.TradeOrderActivity.EXTRA_INSTRUMENT_ID, instrumentId);
+                intent.putExtra(com.casabourse.mobile.ui.trading.TradeOrderActivity.EXTRA_ORDER_TYPE, "ACHAT");
+                startActivity(intent);
+            });
+        }
+
+        if (btnSellStock != null) {
+            btnSellStock.setOnClickListener(v -> {
+                Intent intent = new Intent(StockDetailsActivity.this, com.casabourse.mobile.ui.trading.TradeOrderActivity.class);
+                intent.putExtra(com.casabourse.mobile.ui.trading.TradeOrderActivity.EXTRA_INSTRUMENT_ID, instrumentId);
+                intent.putExtra(com.casabourse.mobile.ui.trading.TradeOrderActivity.EXTRA_ORDER_TYPE, "VENTE");
+                startActivity(intent);
+            });
+        }
     }
 
     private void setupChartStyle() {

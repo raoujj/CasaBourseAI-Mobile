@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+ Projet : CasaBourse AI
+ Fichier : activity_splash.xml
+ Description : Disposition graphique de l'écran de démarrage avec halo turquoise et logo centré
+ Responsable(s) :
+ - Nom Prénom
+-->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_main">
+
+    <!-- Container central pour le logo, halo, titre et slogan -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/container_splash_center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toTopOf="@+id/tv_splash_version"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.45">
+
+        <!-- Halo turquoise pulsant derrière le logo -->
+        <View
+            android:id="@+id/view_logo_halo"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:background="@drawable/bg_splash_halo"
+            app:layout_constraintBottom_toBottomOf="@+id/iv_splash_logo"
+            app:layout_constraintEnd_toEndOf="@+id/iv_splash_logo"
+            app:layout_constraintStart_toStartOf="@+id/iv_splash_logo"
+            app:layout_constraintTop_toTopOf="@+id/iv_splash_logo" />
+
+        <!-- Logo Officiel CasaBourse AI -->
+        <ImageView
+            android:id="@+id/iv_splash_logo"
+            android:layout_width="180dp"
+            android:layout_height="180dp"
+            android:contentDescription="Logo CasaBourse AI"
+            android:src="@drawable/logo_casabourse"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Nom de l'application -->
+        <TextView
+            android:id="@+id/tv_splash_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="CasaBourse AI"
+            android:textColor="@color/text_primary"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/iv_splash_logo" />
+
+        <!-- Slogan Officiel -->
+        <TextView
+            android:id="@+id/tv_splash_slogan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Bourse de Casablanca, données et intelligence"
+            android:textColor="@color/green_up"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/tv_splash_title" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!-- Version en bas de page -->
+    <TextView
+        android:id="@+id/tv_splash_version"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:text="Version 1.0.0"
+        android:textColor="@color/text_muted"
+        android:textSize="12sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

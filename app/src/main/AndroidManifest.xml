@@ -2,7 +2,7 @@
 <!--
  Projet : CasaBourse AI
  Fichier : AndroidManifest.xml
- Description : Configuration du manifeste Android avec autorisations réseau et déclaration des 7 activités du TP1 + HeatmapActivity
+ Description : Configuration du manifeste Android avec SplashActivity comme activité de démarrage unique
  Responsable(s) :
  - Nom Prénom
 -->
@@ -25,16 +25,22 @@
         android:networkSecurityConfig="@xml/network_security_config"
         android:theme="@style/Theme.CasaBourseAI">
 
-        <!-- 1. Activité Principale (Bottom Navigation & 5 Fragments) -->
+        <!-- 0. Écran de Démarrage Professionnel (Splash Screen Unique LAUNCHER) -->
         <activity
-            android:name=".MainActivity"
+            android:name=".ui.splash.SplashActivity"
             android:exported="true"
-            android:windowSoftInputMode="adjustResize">
+            android:theme="@style/Theme.CasaBourseAI.Splash">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- 1. Activité Principale (Bottom Navigation & 5 Fragments) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize" />
 
         <!-- 2. Fiche Détaillée d'une Action (F2 - Connectée ASP.NET Core) -->
         <activity

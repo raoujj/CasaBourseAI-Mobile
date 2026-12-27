@@ -25,6 +25,7 @@ import retrofit2.Call;
 import retrofit2.http.Body;
 import retrofit2.http.DELETE;
 import retrofit2.http.GET;
+import retrofit2.http.Header;
 import retrofit2.http.POST;
 import retrofit2.http.Path;
 import retrofit2.http.Query;
@@ -89,5 +90,8 @@ public interface ApiService {
     Call<List<TradeOrderDto>> getTradeOrders();
 
     @POST("api/v1/trade-orders")
-    Call<TradeOrderDto> createTradeOrder(@Body TradeOrderDto orderRequest);
+    Call<TradeOrderDto> createTradeOrder(
+            @Header("Idempotency-Key") String idempotencyKey,
+            @Body TradeOrderDto orderRequest
+    );
 }

@@ -13,4 +13,11 @@
     </style>
 
     <style name="Theme.CasaBourseAI" parent="Base.Theme.CasaBourseAI" />
+
+    <!-- Theme dédié à l'écran Splash pour éviter tout flash blanc au lancement -->
+    <style name="Theme.CasaBourseAI.Splash" parent="Base.Theme.CasaBourseAI">
+        <item name="android:windowBackground">@color/bg_main</item>
+        <item name="android:statusBarColor">@color/bg_main</item>
+        <item name="android:navigationBarColor">@color/bg_main</item>
+    </style>
 </resources>

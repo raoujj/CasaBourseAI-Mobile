@@ -9,6 +9,8 @@ package com.casabourse.mobile.data.remote.dto;
 
 import com.google.gson.annotations.SerializedName;
 
+import java.util.List;
+
 public class PortfolioDto {
 
     @SerializedName("totalValue")
@@ -20,6 +22,9 @@ public class PortfolioDto {
     @SerializedName("cashBalance")
     private Double cashBalance;
 
+    @SerializedName("cash")
+    private Double cash;
+
     @SerializedName("dailyPnl")
     private Double dailyPnl;
 
@@ -29,12 +34,16 @@ public class PortfolioDto {
     @SerializedName("currency")
     private String currency;
 
+    @SerializedName("positions")
+    private List<PortfolioPositionDto> positions;
+
     public PortfolioDto() {}
 
-    public Double getTotalValue() { return totalValue; }
-    public Double getInvestedValue() { return investedValue; }
-    public Double getCashBalance() { return cashBalance; }
-    public Double getDailyPnl() { return dailyPnl; }
-    public Double getDailyPnlPercent() { return dailyPnlPercent; }
-    public String getCurrency() { return currency; }
+    public Double getTotalValue() { return totalValue != null ? totalValue : (cashBalance != null ? cashBalance : 0.0); }
+    public Double getInvestedValue() { return investedValue != null ? investedValue : 0.0; }
+    public Double getCashBalance() { return cashBalance != null ? cashBalance : (cash != null ? cash : 100000.0); }
+    public Double getDailyPnl() { return dailyPnl != null ? dailyPnl : 0.0; }
+    public Double getDailyPnlPercent() { return dailyPnlPercent != null ? dailyPnlPercent : 0.0; }
+    public String getCurrency() { return currency != null ? currency : "MAD"; }
+    public List<PortfolioPositionDto> getPositions() { return positions; }
 }

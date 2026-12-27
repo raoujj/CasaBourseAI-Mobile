@@ -2,14 +2,7 @@
 <!--
  Projet : CasaBourse AI
  Fichier : fragment_more.xml
- Description : Interface graphique de l'onglet Plus avec accès aux dividendes et architecture système (F9)
- Responsable(s) :
- - Nom Prénom
--->
-<!--
- Projet : CasaBourse AI
- Fichier : fragment_more.xml
- Description : Interface graphique de l'onglet Plus avec accès aux dividendes et informations sur le projet (F9)
+ Description : Interface graphique de l'onglet Plus avec accès aux dividendes, état du serveur et architecture système
  Responsable(s) :
  - Nom Prénom
 -->
@@ -69,7 +62,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Historique des Dividendes (F9)"
+                        android:text="Historique des Dividendes"
                         android:textColor="@color/text_primary"
                         android:textSize="16sp"
                         android:textStyle="bold" />
@@ -78,7 +71,7 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="2dp"
-                        android:text="Consulter les dividendes distribués par année (Spinner + ListView)"
+                        android:text="Consulter les dividendes distribués par année"
                         android:textColor="@color/text_secondary"
                         android:textSize="12sp" />
                 </LinearLayout>
@@ -91,9 +84,9 @@
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- Card System Architecture -->
+        <!-- Card Server Health Check -->
         <com.google.android.material.card.MaterialCardView
-            android:id="@+id/card_arch"
+            android:id="@+id/card_health"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="16dp"
@@ -111,22 +104,70 @@
                 android:orientation="vertical"
                 android:padding="16dp">
 
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="État du serveur C#"
+                        android:textColor="@color/text_primary"
+                        android:textSize="15sp"
+                        android:textStyle="bold" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_check_health"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="36dp"
+                        android:text="Vérifier"
+                        android:textColor="@color/primary_blue"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tv_server_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Cliquez sur Vérifier pour tester la connexion"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Card System Architecture -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/card_arch"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="14dp"
+            app:cardBackgroundColor="@color/surface"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="0dp"
+            app:layout_constraintTop_toBottomOf="@+id/card_health"
+            app:strokeColor="@color/divider"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="@string/sys_architecture"
+                    android:text="Architecture du Système"
                     android:textColor="@color/primary_blue"
                     android:textSize="15sp"
                     android:textStyle="bold" />
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:lineSpacingExtra="4dp"
-                    android:text="@string/sys_arch_desc"
-                    android:textColor="@color/text_secondary"
-                    android:textSize="13sp" />
 
                 <View
                     android:layout_width="match_parent"
@@ -137,7 +178,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="• Mobile Native : Java + XML Views (MVVM)"
+                    android:text="• Mobile : Java + XML Views (MVVM)"
                     android:textColor="@color/text_primary"
                     android:textSize="13sp" />
 
@@ -153,7 +194,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="• ML &amp; Data : Python (LSTM / Transformer)"
+                    android:text="• Données &amp; Prédictions : MongoDB, modèle HistGradientBoosting entraîné en Python"
                     android:textColor="@color/text_primary"
                     android:textSize="13sp" />
 
@@ -183,7 +224,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="@string/univ_project"
+                    android:text="À propos de CasaBourse AI"
                     android:textColor="@color/text_primary"
                     android:textSize="15sp"
                     android:textStyle="bold" />
@@ -192,7 +233,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="6dp"
-                    android:text="@string/about_dev"
+                    android:text="Projet universitaire • Bourse de Casablanca • Version 1.0.0"
                     android:textColor="@color/text_secondary"
                     android:textSize="13sp" />
 
@@ -200,7 +241,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="6dp"
-                    android:text="@string/version_info"
+                    android:text="Données de démonstration, ordres simulés, aucun conseil financier."
                     android:textColor="@color/text_muted"
                     android:textSize="12sp" />
 
