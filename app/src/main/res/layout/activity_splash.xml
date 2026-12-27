@@ -5,19 +5,6 @@
   Rôle : Disposition graphique de l'écran de démarrage avec logo centré et halo
   Projet : CasaBourseAI - Application Android Java/XML
 -->
-<!--
-  Fichier : activity_splash.xml
-  Responsable : ALI RAOUJ
-  Rôle : Disposition graphique de l'écran de démarrage avec logo centré et halo
-  Projet : CasaBourseAI - Application Android Java/XML
--->
-<!--
- Projet : CasaBourse AI
- Fichier : activity_splash.xml
- Description : Disposition graphique de l'écran de démarrage avec halo turquoise et logo centré
- Responsable(s) :
- - Nom Prénom
--->
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"

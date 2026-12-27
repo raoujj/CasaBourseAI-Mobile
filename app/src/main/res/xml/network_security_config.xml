@@ -5,11 +5,6 @@
   Rôle : Configuration de sécurité réseau restreignant le trafic HTTP clairtext
   Projet : CasaBourseAI - Application Android Java/XML
 -->
-<!--
- Projet : CasaBourse AI
- Fichier : network_security_config.xml
- Description : Configuration de sécurité réseau restreignant le trafic HTTP clairtext aux seuls serveurs locaux et émulateurs
--->
 <network-security-config>
     <domain-config cleartextTrafficPermitted="true">
         <domain includeSubdomains="false">10.0.2.2</domain>

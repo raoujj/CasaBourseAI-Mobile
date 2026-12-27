@@ -5,19 +5,6 @@
   Rôle : Layout de l'onglet Plus avec accès aux dividendes, santé serveur et architecture
   Projet : CasaBourseAI - Application Android Java/XML
 -->
-<!--
-  Fichier : fragment_more.xml
-  Responsable : RACHID
-  Rôle : Layout de l'onglet Plus avec accès aux dividendes, santé serveur et architecture
-  Projet : CasaBourseAI - Application Android Java/XML
--->
-<!--
- Projet : CasaBourse AI
- Fichier : fragment_more.xml
- Description : Interface graphique de l'onglet Plus avec accès aux dividendes, état du serveur et architecture système
- Responsable(s) :
- - Nom Prénom
--->
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"

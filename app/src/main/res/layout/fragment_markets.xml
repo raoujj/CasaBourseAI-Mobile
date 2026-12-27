@@ -5,19 +5,6 @@
   Rôle : Layout de la liste des marchés avec recherche, indices et boutons de filtres
   Projet : CasaBourseAI - Application Android Java/XML
 -->
-<!--
-  Fichier : fragment_markets.xml
-  Responsable : ALI RAOUJ
-  Rôle : Layout de la liste des marchés avec recherche, indices et boutons de filtres
-  Projet : CasaBourseAI - Application Android Java/XML
--->
-<!--
- Projet : CasaBourse AI
- Fichier : fragment_markets.xml
- Description : Interface graphique de la liste des marchés avec recherche, filtres et accès à la Heatmap (F1 & Phase 2)
- Responsable(s) :
- - Nom Prénom
--->
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"

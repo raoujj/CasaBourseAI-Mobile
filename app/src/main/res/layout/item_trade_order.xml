@@ -5,19 +5,6 @@
   Rôle : Layout d'une ligne de transaction dans l'historique des ordres
   Projet : CasaBourseAI - Application Android Java/XML
 -->
-<!--
-  Fichier : item_trade_order.xml
-  Responsable : AYOUB ENNEJAR
-  Rôle : Layout d'une ligne de transaction dans l'historique des ordres
-  Projet : CasaBourseAI - Application Android Java/XML
--->
-<!--
- Projet : CasaBourse AI
- Fichier : item_trade_order.xml
- Description : Disposition graphique d'une ligne d'historique de transaction simulée
- Responsable(s) :
- - Nom Prénom
--->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"

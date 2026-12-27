@@ -5,19 +5,6 @@
   Rôle : Layout du portefeuille simulé avec résumé financier, boutons d'action et positions
   Projet : CasaBourseAI - Application Android Java/XML
 -->
-<!--
-  Fichier : fragment_trading.xml
-  Responsable : AYOUB ENNEJAR
-  Rôle : Layout du portefeuille simulé avec résumé financier, boutons d'action et positions
-  Projet : CasaBourseAI - Application Android Java/XML
--->
-<!--
- Projet : CasaBourse AI
- Fichier : fragment_trading.xml
- Description : Interface graphique du portefeuille de trading simulé avec positions dynamiques et état vide (F5)
- Responsable(s) :
- - Nom Prénom
--->
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"

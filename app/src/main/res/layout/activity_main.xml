@@ -5,19 +5,6 @@
   Rôle : Layout principal avec Toolbar, conteneur de fragments et BottomNavigationView
   Projet : CasaBourseAI - Application Android Java/XML
 -->
-<!--
-  Fichier : activity_main.xml
-  Responsable : ALI RAOUJ
-  Rôle : Layout principal avec Toolbar, conteneur de fragments et BottomNavigationView
-  Projet : CasaBourseAI - Application Android Java/XML
--->
-<!--
- Projet : CasaBourse AI
- Fichier : activity_main.xml
- Description : Interface principale avec Toolbar, Options Menu, Container de Fragments et BottomNavigationView avec Insets adaptatifs
- Responsable(s) :
- - Nom Prénom
--->
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"

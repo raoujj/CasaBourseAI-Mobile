@@ -5,19 +5,6 @@
   Rôle : Layout du formulaire de passation d'ordre de trading simulé
   Projet : CasaBourseAI - Application Android Java/XML
 -->
-<!--
-  Fichier : activity_trade_order.xml
-  Responsable : AYOUB ENNEJAR
-  Rôle : Layout du formulaire de passation d'ordre de trading simulé
-  Projet : CasaBourseAI - Application Android Java/XML
--->
-<!--
- Projet : CasaBourse AI
- Fichier : activity_trade_order.xml
- Description : Interface de saisie et confirmation d'un ordre de trading simulé (F6)
- Responsable(s) :
- - Nom Prénom
--->
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"

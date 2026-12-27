@@ -5,13 +5,6 @@
   Rôle : Menu contextuel PopupMenu sur chaque carte d'action
   Projet : CasaBourseAI - Application Android Java/XML
 -->
-<!--
- Projet : CasaBourse AI
- Fichier : popup_instrument_menu.xml
- Description : Menu contextuel PopupMenu pour les actions sur un instrument financier
- Responsable(s) :
- - Nom Prénom
--->
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
 
     <item

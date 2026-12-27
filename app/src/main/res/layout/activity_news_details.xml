@@ -5,19 +5,6 @@
   Rôle : Layout de lecture complète d'un article financier
   Projet : CasaBourseAI - Application Android Java/XML
 -->
-<!--
-  Fichier : activity_news_details.xml
-  Responsable : RACHID
-  Rôle : Layout de lecture complète d'un article financier
-  Projet : CasaBourseAI - Application Android Java/XML
--->
-<!--
- Projet : CasaBourse AI
- Fichier : activity_news_details.xml
- Description : Interface graphique de consultation détaillée d'un article d'actualité financière (F8)
- Responsable(s) :
- - Nom Prénom
--->
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"

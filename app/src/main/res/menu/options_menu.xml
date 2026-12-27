@@ -5,13 +5,6 @@
   Rôle : Menu d'options de la Toolbar principale (Actualiser, À propos)
   Projet : CasaBourseAI - Application Android Java/XML
 -->
-<!--
- Projet : CasaBourse AI
- Fichier : options_menu.xml
- Description : Menu d'options principal de la Toolbar (Actualiser et À propos)
- Responsable(s) :
- - Nom Prénom
--->
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
 
