@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : HeatmapAdapter.java
- * Description : Adaptateur ArrayAdapter<Instrument> personnalisé pour la Carte de Chaleur (Market Heatmap - F1 & TP1)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Adaptateur ArrayAdapter pour l'affichage des cases colorées de la Carte de Chaleur
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.markets;
 

@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : AppDatabase.java
- * Description : Class stub de base de données locale pour l'intégration Room
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Base de données Room abstraite SQLite (Perspective de persistance locale)
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.local;
 

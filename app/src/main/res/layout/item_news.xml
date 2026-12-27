@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : item_news.xml
+  Responsable : RACHID
+  Rôle : Layout d'un article dans la liste des actualités financières
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
+  Fichier : item_news.xml
+  Responsable : RACHID
+  Rôle : Layout d'un article dans la liste des actualités financières
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : item_news.xml
  Description : Disposition d'une carte d'actualité financière dans la liste (F8)

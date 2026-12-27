@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : PortfolioPositionDto.java
- * Description : DTO représentant une position active dans le portefeuille (GET /api/v1/portfolio)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : DTO représentant une position active dans le portefeuille
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.remote.dto;
 

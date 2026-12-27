@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : options_menu.xml
+  Responsable : ALI RAOUJ
+  Rôle : Menu d'options de la Toolbar principale (Actualiser, À propos)
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : options_menu.xml
  Description : Menu d'options principal de la Toolbar (Actualiser et À propos)

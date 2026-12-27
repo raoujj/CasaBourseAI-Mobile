@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : activity_news_details.xml
+  Responsable : RACHID
+  Rôle : Layout de lecture complète d'un article financier
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
+  Fichier : activity_news_details.xml
+  Responsable : RACHID
+  Rôle : Layout de lecture complète d'un article financier
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : activity_news_details.xml
  Description : Interface graphique de consultation détaillée d'un article d'actualité financière (F8)

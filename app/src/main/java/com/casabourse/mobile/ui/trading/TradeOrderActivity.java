@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : TradeOrderActivity.java
- * Description : Écran d'exécution d'un ordre d'achat/vente avec traçabilité Logcat, vérification de solde et ID d'instrument réel (F6)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : Écran de passation d'un ordre d'achat ou de vente simulé avec calculs décimaux
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.trading;
 

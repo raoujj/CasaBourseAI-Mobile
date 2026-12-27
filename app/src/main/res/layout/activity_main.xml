@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : activity_main.xml
+  Responsable : ALI RAOUJ
+  Rôle : Layout principal avec Toolbar, conteneur de fragments et BottomNavigationView
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
+  Fichier : activity_main.xml
+  Responsable : ALI RAOUJ
+  Rôle : Layout principal avec Toolbar, conteneur de fragments et BottomNavigationView
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : activity_main.xml
  Description : Interface principale avec Toolbar, Options Menu, Container de Fragments et BottomNavigationView avec Insets adaptatifs

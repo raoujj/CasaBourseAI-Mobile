@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : TradeOrder.java
- * Description : Modèle de données représentant une transaction boursière simulée
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Modèle d'ordre de trading simulé avec montant BigDecimal
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.model;
 

@@ -1,7 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : TradeOrderValidationTest.java
- * Description : Tests unitaires automatisés pour les calculs décimaux et les règles de validation d'un ordre simulé
+ * Responsable : RACHID
+ * Rôle : Tests unitaires automatisés pour la validation d'ordres et calculs décimaux
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile;
 

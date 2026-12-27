@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  Fichier : themes.xml
+  Responsable : ALI RAOUJ
+  Rôle : Thèmes de l'application basés sur Material3 Dark NoActionBar
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
 <resources xmlns:tools="http://schemas.android.com/tools">
     <!-- Base application theme with Dark Financial Palette -->
     <style name="Base.Theme.CasaBourseAI" parent="Theme.Material3.Dark.NoActionBar">

@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : NewsFragment.java
- * Description : Fragment de consultation du fil d'actualités avec gestion de l'état vide professionnel (F8)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Fragment de consultation du fil d'actualités financières boursières marocaines
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.news;
 

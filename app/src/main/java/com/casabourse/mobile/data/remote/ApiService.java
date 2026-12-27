@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : ApiService.java
- * Description : Contrat complet des endpoints REST pour l'API ASP.NET Core (.NET 10, C#)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : Interface de contrat REST déclarant les endpoints d'ASP.NET Core Web API
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.remote;
 

@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : NewsDto.java
- * Description : DTO correspondant à l'endpoint GET /api/v1/news d'ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : DTO correspondant aux endpoints GET /api/v1/news d'ASP.NET Core
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.remote.dto;
 

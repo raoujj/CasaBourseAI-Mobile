@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : NewsDetailsViewModel.java
- * Description : ViewModel gérant la lecture complète d'un article financier (F8)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : ViewModel gérant la récupération d'un article financier par identifiant
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.news;
 

@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : TradingRepository.java
- * Description : Repository gérant les requêtes réelles du backend ASP.NET Core pour le Trading avec extraction propre du champ "error" JSON (F5, F6, F7)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : Repository gérant le portefeuille simulé, l'historique et la soumission d'ordres
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.repository;
 

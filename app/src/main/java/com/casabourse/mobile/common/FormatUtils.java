@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : FormatUtils.java
- * Description : Classe utilitaire pour le formatage des prix en MAD et des pourcentages de variation (Garantie Anti-NaN)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : Classe utilitaire de formatage des prix en MAD et des pourcentages avec protection anti-NaN
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.common;
 

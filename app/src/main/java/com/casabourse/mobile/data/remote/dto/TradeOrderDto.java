@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : TradeOrderDto.java
- * Description : DTO correspondant aux endpoints GET/POST /api/v1/trade-orders d'ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : DTO correspondant aux endpoints GET/POST /api/v1/trade-orders
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.remote.dto;
 

@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : MarketsViewModel.java
- * Description : ViewModel gérant la recherche, le filtrage et la liste des instruments de marché
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : ViewModel gérant le filtrage réactif et la recherche de la liste des marchés
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.markets;
 

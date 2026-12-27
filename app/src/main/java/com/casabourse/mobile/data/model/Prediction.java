@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : Prediction.java
- * Description : Modèle de données pour les prévisions algorithmiques de démonstration
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Modèle de prédiction algorithmique ML (signal, cible, horizon, modèle)
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.model;
 

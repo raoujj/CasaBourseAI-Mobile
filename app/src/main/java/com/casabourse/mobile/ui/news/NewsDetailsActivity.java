@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : NewsDetailsActivity.java
- * Description : Écran de lecture détaillée d'un article financier géré via NewsDetailsViewModel (F8, MVVM)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Écran de lecture détaillée d'un article d'actualité financière
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.news;
 

@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : FavoritesViewModel.java
- * Description : ViewModel gérant la liste des actions favorites connectée à l'API C# ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : ViewModel gérant la liste des favoris et la bascule dynamique d'étoile
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.favorites;
 

@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : PredictionsFragment.java
- * Description : Fragment d'affichage des prévisions connectées à l'API ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : Fragment réutilisable des prédictions IA d'une action
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.predictions;
 

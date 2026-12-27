@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : item_portfolio_position.xml
+  Responsable : AYOUB ENNEJAR
+  Rôle : Layout d'une carte de position active dans le portefeuille
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
+  Fichier : item_portfolio_position.xml
+  Responsable : AYOUB ENNEJAR
+  Rôle : Layout d'une carte de position active dans le portefeuille
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : item_portfolio_position.xml
  Description : Disposition graphique d'une position active dans le portefeuille simulé

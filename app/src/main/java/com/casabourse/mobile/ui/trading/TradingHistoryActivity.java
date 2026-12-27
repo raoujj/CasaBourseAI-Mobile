@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : TradingHistoryActivity.java
- * Description : Écran d'historique des ordres simulés avec résolution des noms d'instruments et formatage de date (F7)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : Écran d'historique des ordres simulés avec ListView et TradeOrderAdapter
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.trading;
 

@@ -1,4 +1,9 @@
-
+/*
+ * Fichier : NetworkClient.java
+ * Responsable : ALI RAOUJ
+ * Rôle : Singleton de configuration du client HTTP Retrofit 2, OkHttp 4 et Gson
+ * Projet : CasaBourseAI - Application Android Java/XML
+ */
 package com.casabourse.mobile.data.remote;
 
 import android.util.Log;

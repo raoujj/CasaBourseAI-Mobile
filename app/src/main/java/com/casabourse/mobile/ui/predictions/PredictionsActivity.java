@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : PredictionsActivity.java
- * Description : Écran d'affichage des prévisions IA avec Passeport de Confiance ML (HistGradientBoosting v2.4, F3)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : Écran d'affichage des prédictions IA avec Passeport de Confiance ML
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.predictions;
 

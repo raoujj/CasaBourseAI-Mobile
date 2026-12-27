@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : DividendsViewModel.java
- * Description : ViewModel gérant les requêtes de dividendes par année (F9)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : ViewModel gérant les dividendes boursiers filtrés par année
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.settings;
 

@@ -1,7 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : FormatUtilsTest.java
- * Description : Tests unitaires automatisés pour la classe utilitaire de formatage monétaire et de pourcentages
+ * Responsable : RACHID
+ * Rôle : Tests unitaires automatisés pour le formatage des prix et pourcentages
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile;
 

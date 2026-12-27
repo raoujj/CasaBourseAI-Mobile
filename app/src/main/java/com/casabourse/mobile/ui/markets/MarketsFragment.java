@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : MarketsFragment.java
- * Description : Fragment de consultation de la liste des marchés avec recherche, filtres et accès à la Heatmap (F1)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : Fragment de consultation de la liste des marchés avec recherche, filtres et PopupMenu
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.markets;
 

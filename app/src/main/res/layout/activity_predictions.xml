@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : activity_predictions.xml
+  Responsable : AYOUB ENNEJAR
+  Rôle : Layout des prédictions IA avec signal prédictif et métriques du modèle ML
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
+  Fichier : activity_predictions.xml
+  Responsable : AYOUB ENNEJAR
+  Rôle : Layout des prédictions IA avec signal prédictif et métriques du modèle ML
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : activity_predictions.xml
  Description : Interface graphique de consultation des prévisions IA de démonstration (F3)

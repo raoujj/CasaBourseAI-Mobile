@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : PriceHistoryDto.java
- * Description : DTO correspondant à l'endpoint GET /api/v1/instruments/{id}/prices d'ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : DTO correspondant à l'endpoint GET /api/v1/instruments/{id}/prices
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.remote.dto;
 

@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : OverviewDto.java
- * Description : DTO correspondant à l'endpoint GET /api/v1/instruments/{id}/overview d'ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : DTO correspondant à l'endpoint GET /api/v1/instruments/{id}/overview
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.remote.dto;
 

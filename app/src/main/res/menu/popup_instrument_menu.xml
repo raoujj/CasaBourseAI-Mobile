@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : popup_instrument_menu.xml
+  Responsable : ALI RAOUJ
+  Rôle : Menu contextuel PopupMenu sur chaque carte d'action
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : popup_instrument_menu.xml
  Description : Menu contextuel PopupMenu pour les actions sur un instrument financier

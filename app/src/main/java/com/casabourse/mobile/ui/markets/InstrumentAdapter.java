@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : InstrumentAdapter.java
- * Description : Adaptateur RecyclerView avec support de PopupMenu contextuel pour chaque action (F1 & TP1)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : Adaptateur RecyclerView avec ViewHolder pour l'affichage des cartes d'actions
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.markets;
 

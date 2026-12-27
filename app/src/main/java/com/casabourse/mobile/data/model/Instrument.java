@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : Instrument.java
- * Description : Modèle de données représentatif d'une action cotée à la Bourse de Casablanca
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Modèle POCO représentatif d'une action cotée à la Bourse de Casablanca
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.model;
 

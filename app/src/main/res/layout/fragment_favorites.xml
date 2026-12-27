@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : fragment_favorites.xml
+  Responsable : AYOUB ENNEJAR
+  Rôle : Layout de la liste des valeurs favorites avec RecyclerView et état vide
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
+  Fichier : fragment_favorites.xml
+  Responsable : AYOUB ENNEJAR
+  Rôle : Layout de la liste des valeurs favorites avec RecyclerView et état vide
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : fragment_favorites.xml
  Description : Interface graphique du fragment des actions favorites (F4)

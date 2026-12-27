@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : NewsAdapter.java
- * Description : Adaptateur RecyclerView pour les articles d'actualités financières avec clic d'ouverture (F8)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Adaptateur RecyclerView pour l'affichage des cartes d'actualités financières
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.news;
 

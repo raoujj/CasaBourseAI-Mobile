@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : StockDetailsFragment.java
- * Description : Fragment réutilisable pour la fiche détaillée connectée à l'API C# ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : Fragment réutilisable d'affichage des détails d'une action
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.details;
 

@@ -1,7 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : MarketBreadthCalculatorTest.java
- * Description : Tests unitaires automatisés pour le calcul de la Largeur du Marché (Market Breadth)
+ * Responsable : RACHID
+ * Rôle : Tests unitaires automatisés pour le calcul de la Largeur du Marché
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile;
 

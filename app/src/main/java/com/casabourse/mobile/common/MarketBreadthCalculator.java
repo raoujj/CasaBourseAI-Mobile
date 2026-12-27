@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : MarketBreadthCalculator.java
- * Description : Classe utilitaire de calcul réactif de la Largeur du Marché (Market Breadth) sur les données réelles
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Classe utilitaire de calcul de la Largeur du Marché (Hausses, Baisses, Médiane)
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.common;
 

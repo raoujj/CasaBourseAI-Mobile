@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : FavoritesRepository.java
- * Description : Repository gérant la consultation et la bascule des favoris avec fallback local (F4)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : Repository gérant la consultation et la modification des favoris utilisateur
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.repository;
 

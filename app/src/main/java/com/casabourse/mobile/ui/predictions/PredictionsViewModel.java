@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : PredictionsViewModel.java
- * Description : ViewModel gérant la récupération des prévisions algorithmiques en temps réel depuis l'API ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : ViewModel gérant la récupération des prédictions ML pour une action
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.predictions;
 

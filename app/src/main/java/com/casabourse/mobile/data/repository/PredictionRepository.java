@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : PredictionRepository.java
- * Description : Repository gérant les requêtes asynchrones Retrofit vers l'API ASP.NET Core pour les prédictions
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : Repository gérant la récupération des prédictions hebdomadaires du modèle ML
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.repository;
 

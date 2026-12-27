@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : NewsViewModel.java
- * Description : ViewModel gérant la récupération du flux d'actualités financières via l'API ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : ViewModel gérant le chargement du flux d'actualités financières
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.news;
 

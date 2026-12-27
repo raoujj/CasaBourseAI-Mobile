@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : StockDetailsRepository.java
- * Description : Repository gérant les requêtes asynchrones Retrofit vers l'API ASP.NET Core pour la fiche détaillée
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : Repository d'accès aux détails, à l'historique de cours et aux statistiques d'une action
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.repository;
 

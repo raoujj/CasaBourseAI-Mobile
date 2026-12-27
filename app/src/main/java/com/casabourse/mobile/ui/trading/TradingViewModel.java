@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : TradingViewModel.java
- * Description : ViewModel gérant les données du portefeuille de trading connecté à l'API C# ASP.NET Core (F5)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : ViewModel gérant la consultation et la mise à jour réactive du portefeuille
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.trading;
 

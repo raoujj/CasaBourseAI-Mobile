@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : SettingsViewModel.java
- * Description : ViewModel gérant la logique métier des paramètres
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : ViewModel de gestion des paramètres et informations système
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.settings;
 

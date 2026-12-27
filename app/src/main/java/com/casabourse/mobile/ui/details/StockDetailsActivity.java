@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : StockDetailsActivity.java
- * Description : Fiche détaillée connectée exclusivement au Backend C# ASP.NET Core via Retrofit et MPAndroidChart (F2)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : Fiche détaillée d'une action avec graphique MPAndroidChart et grille de statistiques
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.details;
 

@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : StockDetailsViewModel.java
- * Description : ViewModel gérant les données de la fiche détaillée exclusivement chargées via l'API C# ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : ViewModel gérant l'aperçu, l'historique et les statistiques d'une action
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.details;
 

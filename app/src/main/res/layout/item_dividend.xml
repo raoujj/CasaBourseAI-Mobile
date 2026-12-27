@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : item_dividend.xml
+  Responsable : RACHID
+  Rôle : Layout d'une ligne d'information de dividende dans la ListView
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
+  Fichier : item_dividend.xml
+  Responsable : RACHID
+  Rôle : Layout d'une ligne d'information de dividende dans la ListView
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : item_dividend.xml
  Description : Disposition graphique d'une ligne d'information de dividende

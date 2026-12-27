@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : Dividend.java
- * Description : Modèle de données représentant un dividende versé par une société cotée
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Modèle représentatif du versement d'un dividende par exercice
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.model;
 

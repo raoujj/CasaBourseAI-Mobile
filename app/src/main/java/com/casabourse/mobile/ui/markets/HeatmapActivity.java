@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : HeatmapActivity.java
- * Description : Activité autonome affichant la Carte de Chaleur et le baromètre de Largeur du Marché (Market Heatmap - Phase 2)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Écran autonome de la Carte de Chaleur du Marché (Market Heatmap & Largeur)
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.markets;
 

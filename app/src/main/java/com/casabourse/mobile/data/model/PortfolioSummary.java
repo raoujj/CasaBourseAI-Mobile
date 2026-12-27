@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : PortfolioSummary.java
- * Description : Modèle de données résumant l'état du portefeuille de trading simulé
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Modèle du bilan financier récapitulatif du portefeuille
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.model;
 

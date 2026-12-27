@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : HeatmapViewModel.java
- * Description : ViewModel gérant la liste d'instruments et les calculs de Largeur du Marché pour la Heatmap
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : ViewModel gérant le tri de la Heatmap et les calculs de Largeur du Marché
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.markets;
 

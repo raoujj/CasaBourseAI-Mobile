@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : TradingFragment.java
- * Description : Fragment du portefeuille simulé avec résolution dynamique des noms d'instruments et PRU réel (F5)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : Fragment du portefeuille simulé affichant le bilan financier et les positions actives
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.trading;
 

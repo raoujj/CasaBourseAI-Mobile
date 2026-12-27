@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : MarketRepository.java
- * Description : Repository principal gérant la liste des actions et le suivi réactif des favoris (F1, F4)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : Repository principal gérant la liste des cotations boursières et les favoris
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.repository;
 

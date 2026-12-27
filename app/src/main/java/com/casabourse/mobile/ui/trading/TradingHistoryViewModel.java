@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : TradingHistoryViewModel.java
- * Description : ViewModel gérant la liste d'historique des ordres simulés (F7)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : ViewModel gérant la récupération de l'historique des transactions
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.trading;
 

@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : FavoritesFragment.java
- * Description : Fragment de gestion et consultation des actions favorites de l'utilisateur (F4)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : Fragment de consultation et de gestion des actions favorites de l'utilisateur
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.favorites;
 

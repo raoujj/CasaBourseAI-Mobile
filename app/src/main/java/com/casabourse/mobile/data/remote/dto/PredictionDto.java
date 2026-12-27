@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : PredictionDto.java
- * Description : DTO correspondant à l'endpoint GET /api/v1/instruments/{id}/predictions/latest d'ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : DTO correspondant à l'endpoint GET /api/v1/instruments/{id}/predictions/latest
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.remote.dto;
 

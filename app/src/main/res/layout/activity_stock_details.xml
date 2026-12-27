@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : activity_stock_details.xml
+  Responsable : ALI RAOUJ
+  Rôle : Layout détaillé d'une action avec graphique LineChart et statistiques boursières
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
+  Fichier : activity_stock_details.xml
+  Responsable : ALI RAOUJ
+  Rôle : Layout détaillé d'une action avec graphique LineChart et statistiques boursières
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : activity_stock_details.xml
  Description : Disposition native complète de la fiche détaillée connectée à l'API ASP.NET Core (F2)

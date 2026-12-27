@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : MainActivity.java
- * Description : Activité principale hébergeant la BottomNavigationView, la Toolbar avec Options Menu et la navigation par Fragments
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : Activité hôte principale avec BottomNavigationView, Toolbar et gestion des fragments
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile;
 

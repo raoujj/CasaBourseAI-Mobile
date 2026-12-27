@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : item_heatmap_cell.xml
+  Responsable : RACHID
+  Rôle : Layout d'une case dans la grille de la Carte de Chaleur du Marché
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
+  Fichier : item_heatmap_cell.xml
+  Responsable : RACHID
+  Rôle : Layout d'une case dans la grille de la Carte de Chaleur du Marché
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : item_heatmap_cell.xml
  Description : Disposition visuelle d'une case de la Carte de Chaleur du Marché (Market Heatmap)

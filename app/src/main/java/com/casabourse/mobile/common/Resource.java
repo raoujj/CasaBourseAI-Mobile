@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : Resource.java
- * Description : Wrapper générique pour la gestion réactive des états (SUCCESS, ERROR, LOADING)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : Wrapper générique réactif d'état de données (LOADING, SUCCESS, ERROR)
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.common;
 

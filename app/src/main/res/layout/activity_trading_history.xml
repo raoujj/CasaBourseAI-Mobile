@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : activity_trading_history.xml
+  Responsable : AYOUB ENNEJAR
+  Rôle : Layout de l'historique des transactions avec ListView et état vide
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
+  Fichier : activity_trading_history.xml
+  Responsable : AYOUB ENNEJAR
+  Rôle : Layout de l'historique des transactions avec ListView et état vide
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : activity_trading_history.xml
  Description : Interface graphique de l'historique des ordres simulés utilisant ListView et ArrayAdapter (F7)

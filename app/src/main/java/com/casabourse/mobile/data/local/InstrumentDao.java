@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : InstrumentDao.java
- * Description : Interface DAO pour l'accès aux instruments boursiers en cache local
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Interface DAO Room pour l'accès local aux instruments (Perspective locale)
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.local;
 

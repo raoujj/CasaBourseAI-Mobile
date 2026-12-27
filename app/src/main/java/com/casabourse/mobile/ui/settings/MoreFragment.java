@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : MoreFragment.java
- * Description : Fragment Plus avec accès aux dividendes, vérification de l'état de santé du serveur C# et informations du projet
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Fragment Plus offrant l'accès aux dividendes, l'état du serveur et l'architecture
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.settings;
 

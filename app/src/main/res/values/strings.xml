@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  Fichier : strings.xml
+  Responsable : ALI RAOUJ
+  Rôle : Fichier des ressources textuelles centralisées de l'application
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
 <resources>
     <string name="app_name">CasaBourse AI</string>
     <string name="app_tagline">Bourse de Casablanca &amp; Intelligence Artificielle</string>

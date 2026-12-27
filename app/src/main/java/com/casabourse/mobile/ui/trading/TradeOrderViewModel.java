@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : TradeOrderViewModel.java
- * Description : ViewModel gérant les données et l'exécution d'un ordre de trading (F6)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : AYOUB ENNEJAR
+ * Rôle : ViewModel gérant la soumission d'ordres de trading simulés
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.trading;
 

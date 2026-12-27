@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : SplashActivity.java
- * Description : Écran de démarrage professionnel avec animation 3D du logo (rotationY), halo turquoise pulsant, et fondu vers MainActivity
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : ALI RAOUJ
+ * Rôle : Écran de démarrage professionnel avec animation 3D et transition vers MainActivity
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.splash;
 

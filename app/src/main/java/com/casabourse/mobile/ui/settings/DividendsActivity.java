@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : DividendsActivity.java
- * Description : Écran d'historique des dividendes géré via DividendsViewModel, Spinner et ListView (F9, MVVM)
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Écran d'historique des dividendes distribués avec Spinner et ListView
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.ui.settings;
 

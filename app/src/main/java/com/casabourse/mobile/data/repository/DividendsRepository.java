@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : DividendsRepository.java
- * Description : Repository gérant les requêtes de dividendes par année vers l'API C# ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : Repository gérant la consultation des dividendes distribués par année
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.repository;
 

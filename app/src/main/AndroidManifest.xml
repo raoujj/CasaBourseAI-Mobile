@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : AndroidManifest.xml
+  Responsable : ALI RAOUJ
+  Rôle : Manifeste Android déclarant les 7 activités, autorisations et configuration de sécurité
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : AndroidManifest.xml
  Description : Configuration du manifeste Android avec SplashActivity comme activité de démarrage unique

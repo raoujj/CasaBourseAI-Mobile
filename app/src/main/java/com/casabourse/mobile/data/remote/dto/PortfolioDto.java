@@ -1,9 +1,8 @@
 /*
- * Projet : CasaBourse AI
  * Fichier : PortfolioDto.java
- * Description : DTO correspondant à l'endpoint GET /api/v1/portfolio d'ASP.NET Core
- * Responsable(s) :
- * - Nom Prénom
+ * Responsable : RACHID
+ * Rôle : DTO correspondant à l'endpoint GET /api/v1/portfolio d'ASP.NET Core
+ * Projet : CasaBourseAI - Application Android Java/XML
  */
 package com.casabourse.mobile.data.remote.dto;
 

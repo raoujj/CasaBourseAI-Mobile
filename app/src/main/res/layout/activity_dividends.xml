@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
+  Fichier : activity_dividends.xml
+  Responsable : RACHID
+  Rôle : Layout de consultation des dividendes avec sélecteur d'année et ListView
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
+  Fichier : activity_dividends.xml
+  Responsable : RACHID
+  Rôle : Layout de consultation des dividendes avec sélecteur d'année et ListView
+  Projet : CasaBourseAI - Application Android Java/XML
+-->
+<!--
  Projet : CasaBourse AI
  Fichier : activity_dividends.xml
  Description : Interface graphique de consultation des dividendes avec Spinner et ListView (F9)
